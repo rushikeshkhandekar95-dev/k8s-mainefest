@@ -8,4 +8,4 @@ apiversion:v1
           name : nginx-containers
             image : nginx
               pods:
-                ContainerPort : 80
+                ContainerPort : 80dc 

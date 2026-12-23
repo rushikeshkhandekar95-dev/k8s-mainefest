@@ -1,0 +1,7 @@
+pod.yaml
+apiversion: apiversion:v1
+  kind : Pod 
+    metadata :
+      name : mypod
+        labels:
+          app: Ci
