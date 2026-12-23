@@ -1,7 +1,13 @@
-pod.yaml
+## Service .yaml
 apiversion: apiversion:v1
-  kind : Pod 
+  kind : Service
     metadata :
-      name : mypod
-        labels:
-          app: Ci
+      name : cisv
+      
+      spec:
+        type : ClusterIp
+          selector:
+            app: cis
+            ports:
+              - port : 80
+                targetPort:80
